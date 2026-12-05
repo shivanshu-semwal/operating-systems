@@ -1,6 +1,7 @@
 # Summary
 
 - [Introduction](chapter_1.md)
+- [Operating system resources](resources.md)
 - [Linux](linux/index.md)
   - [Architecture](linux/architecture.md)
   - [Startup and shutdown](linux/startup.md)

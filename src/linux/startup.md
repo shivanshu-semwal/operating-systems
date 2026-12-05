@@ -1,5 +1,8 @@
 # Startup and shutdown
 
+For a general reference on UEFI boot partitions, see
+[EFI System Partition (ESP)](../resources.md#boot-and-partitioning).
+
 > A high-level view of how a Linux system starts.
 
 ```mermaid
