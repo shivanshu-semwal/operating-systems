@@ -1,0 +1,82 @@
+.content main {
+    max-width: var(--book-content-width, none);
+}
+
+html {
+    font-family: var(--book-reading-font, "Open Sans", sans-serif);
+}
+
+:root {
+    --mono-font: var(--book-monospace-font, "Source Code Pro", Consolas, monospace);
+}
+
+.book-settings {
+    position: relative;
+}
+
+.book-settings-popup {
+    position: absolute;
+    z-index: 1000;
+    top: var(--menu-bar-height);
+    left: 0;
+    width: min(320px, calc(100vw - 2rem));
+    box-sizing: border-box;
+    padding: 1.6rem;
+    color: var(--fg);
+    background: var(--theme-popup-bg);
+    border: 1px solid var(--theme-popup-border);
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 20%);
+}
+
+.book-settings-popup[hidden] {
+    display: none;
+}
+
+.book-settings-popup h2 {
+    margin: 0 0 1.2rem;
+    font-size: 1.6rem;
+}
+
+.book-settings-field {
+    display: grid;
+    gap: 0.5rem;
+    margin-block: 1.2rem;
+}
+
+.book-settings-field label {
+    font-weight: 600;
+}
+
+.book-settings-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem;
+    color: var(--fg);
+    background: var(--bg);
+    border: 1px solid var(--theme-popup-border);
+    border-radius: 3px;
+    font: inherit;
+}
+
+.book-settings-field select:focus-visible,
+#book-settings-toggle:focus-visible {
+    outline: 2px solid var(--links);
+    outline-offset: 2px;
+}
+
+.book-settings-status {
+    min-height: 1.4em;
+    margin: 1rem 0 0;
+    color: var(--fg);
+    font-size: 0.85em;
+}
+
+[dir="rtl"] .book-settings-popup {
+    left: auto;
+    right: 0;
+}
+
+#mdbook-content .mermaid svg foreignObject code {
+    font-family: var(--book-monospace-font, var(--mono-font)) !important;
+}
