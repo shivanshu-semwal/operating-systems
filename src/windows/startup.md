@@ -1,5 +1,8 @@
 # Startup and shutdown
 
+For a general reference on UEFI boot partitions, see
+[EFI System Partition (ESP)](../resources.md#boot-and-partitioning).
+
 On a modern Windows PC, firmware initializes the hardware and starts
 Windows Boot Manager. The boot manager reads Boot Configuration Data (BCD)
 to choose a Windows installation and boot options. Windows Boot Loader then

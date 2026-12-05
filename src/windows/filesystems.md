@@ -5,6 +5,9 @@ letters such as `C:`. A drive letter is a mount point, not a guarantee that
 the volume is a separate physical disk. Windows also supports mounted
 folders and volumes without drive letters.
 
+For general filesystem references, see
+[Operating system resources](../resources.md#filesystems).
+
 ## On this page
 
 <!-- toc -->
@@ -47,8 +50,9 @@ application and Windows configuration.
 ## Filesystems and volumes
 
 NTFS is the standard general-purpose Windows filesystem for many system and
-fixed data volumes. Windows also supports filesystems such as FAT32 and
-exFAT, which are commonly used for removable storage and cross-device
+fixed data volumes. See the [NTFS overview](https://en.wikipedia.org/wiki/NTFS)
+for a general introduction. Windows also supports filesystems such as FAT32
+and exFAT, which are commonly used for removable storage and cross-device
 compatibility. Filesystem features, file-size limits, permissions, and
 compatibility differ.
 
