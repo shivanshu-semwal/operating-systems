@@ -39,7 +39,11 @@ Linux distributions can provide different **desktop environments**, such as
 GNOME, KDE Plasma, Xfce, or others. A desktop environment typically combines
 panels, settings tools, session management, and default applications.
 Applications can often run across different environments, though appearance
-and integration may vary.
+and integration may vary. See the dedicated guides to
+[how Linux desktop environments work](desktop-environments/architecture.md),
+[GNOME](desktop-environments/gnome.md) and
+[KDE Plasma](desktop-environments/kde-plasma.md) for their architecture,
+configuration, secret storage, and history.
 
 Graphical sessions commonly use either X11 or Wayland display protocols.
 A display server or compositor coordinates screen output and input with
@@ -146,3 +150,6 @@ Installing software and choosing where it comes from are covered in
 use shared services such as D-Bus to communicate with one another or with
 desktop components. The available services depend on the session and
 distribution.
+
+Language, regional-format, and keyboard settings are covered in
+[Languages, locales, and input](localization.md).
