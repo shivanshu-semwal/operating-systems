@@ -1,7 +1,9 @@
 # Startup and shutdown
 
-For a general reference on UEFI boot partitions, see
-[EFI System Partition (ESP)](../resources.md#boot-and-partitioning).
+For background on booting, firmware interfaces, bootloaders, and partition
+layouts, see [Booting and firmware resources](../resources.md#booting-and-firmware).
+The [Linux booting process](../resources.md#booting-and-firmware) is a general
+overview; the sequence below describes common Linux startup stages.
 
 > A high-level view of how a Linux system starts.
 

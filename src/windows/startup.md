@@ -1,7 +1,7 @@
 # Startup and shutdown
 
-For a general reference on UEFI boot partitions, see
-[EFI System Partition (ESP)](../resources.md#boot-and-partitioning).
+For background on booting and firmware interfaces, see
+[Booting and firmware resources](../resources.md#booting-and-firmware).
 
 On a modern Windows PC, firmware initializes the hardware and starts
 Windows Boot Manager. The boot manager reads Boot Configuration Data (BCD)

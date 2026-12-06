@@ -107,3 +107,6 @@ activity, Autoruns for startup entries, and RAMMap for memory use. These
 tools expose detailed system data and some can make powerful changes; obtain
 them from Microsoft and understand a tool before using it. They complement
 built-in tools rather than replacing basic diagnostics or backups.
+
+Windows language preferences, regional formats, and keyboard/input methods
+are covered in [Languages, locales, and input](localization.md).
